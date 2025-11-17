@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>TBAP Admin · Вход</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body class="auth">
+  <section class="auth-card">
+    <h1>TBAP Admin</h1>
+    ${error}
+    <form method="post">
+      <label>Email
+        <input type="email" name="email" autocomplete="username" required />
+      </label>
+      <label>Пароль
+        <input type="password" name="password" autocomplete="current-password" required />
+      </label>
+      <button class="btn" type="submit">Войти</button>
+    </form>
+    <p class="hint">Стандартный логин: admin@tbap.local · Пароль: Admin123!</p>
+  </section>
+</body>
+</html>

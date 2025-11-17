@@ -1,0 +1,282 @@
+:root {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --border: #d4d4d8;
+  --primary: #2563eb;
+  --secondary: #0f172a;
+  --text: #111827;
+  --muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+.user-bar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.user-bar form {
+  margin: 0;
+}
+
+main.content {
+  padding: 32px;
+}
+
+.panel {
+  background: var(--panel);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.card-grid {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.btn {
+  background: var(--primary);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-secondary {
+  background: #475569;
+  margin-right: 12px;
+}
+
+.btn-link {
+  background: transparent;
+  color: var(--primary);
+  padding: 0;
+}
+
+.actions {
+  margin: 24px 0;
+  display: flex;
+  gap: 12px;
+}
+
+.field-row {
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-row input,
+.field-row textarea,
+.field-row select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+.field-inline {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.button-block {
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.message-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message-card {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+}
+
+.message-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.message-meta {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.start-message {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.start-message.empty {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+.flash {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+
+.flash-info {
+  background: #ecfccb;
+}
+
+.flash-error {
+  background: #fee2e2;
+}
+
+.status {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: #e2e8f0;
+  margin-right: 6px;
+}
+
+.status-published {
+  background: #dcfce7;
+}
+
+.status-scheduled {
+  background: #fef3c7;
+}
+
+.form-errors {
+  background: #fee2e2;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.form-errors ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.auth {
+  background: linear-gradient(135deg, #312e81, #1e1b4b);
+  color: white;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--text);
+  padding: 32px;
+  border-radius: 20px;
+  width: min(360px, 90%);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.35);
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-card label {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-card input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.auth-card .hint {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+.fieldset {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
